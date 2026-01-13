@@ -1,0 +1,42 @@
+/* Modal Styles - Donor Theme Applied */
+.modal-overlay {
+  @apply fixed inset-0 bg-black flex items-center justify-center z-50;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  @apply rounded-lg p-6 max-w-md w-full mx-4;
+  background-color: var(--color-surface);
+  border: 1px solid rgba(13, 148, 136, 0.1);
+  box-shadow: var(--shadow-xl);
+}
+
+.modal-wide {
+  @apply max-w-3xl;
+}
+
+.modal-header {
+  @apply text-2xl font-bold mb-4;
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 16px;
+}
+
+.modal-body {
+  @apply space-y-4;
+}
+
+.modal-footer {
+  @apply flex space-x-4 mt-6;
+  border-top: 1px solid rgba(31, 41, 55, 0.1);
+  padding-top: 16px;
+}
+
+.modal-btn {
+  @apply flex-1;
+}
+
+.form-field {
+  @apply mb-4;
+}
+

@@ -1,0 +1,85 @@
+/* Authentication Pages Styles - Donor Theme Applied */
+.auth-container {
+  @apply min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8;
+  background-color: var(--color-bg);
+}
+
+.auth-box {
+  @apply max-w-md w-full space-y-8;
+}
+
+.auth-box-wide {
+  @apply max-w-2xl w-full space-y-8;
+}
+
+.auth-header {
+  @apply mt-6 text-center text-3xl font-extrabold;
+  color: var(--color-primary);
+}
+
+.auth-form {
+  @apply mt-8 space-y-6;
+}
+
+.auth-input-group {
+  @apply rounded-md shadow-sm -space-y-px;
+}
+
+.auth-input {
+  @apply appearance-none rounded-none relative block w-full px-3 py-2 border placeholder-gray-500 focus:outline-none focus:z-10 sm:text-sm;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border-color: rgba(13, 148, 136, 0.2);
+  transition: all 0.2s;
+}
+
+.auth-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.auth-input-first {
+  @apply rounded-t-md;
+}
+
+.auth-input-last {
+  @apply rounded-b-md;
+}
+
+.auth-submit-btn {
+  @apply relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50;
+  background-color: var(--color-primary);
+  focus-ring-color: var(--focus-ring);
+  transition: all 0.3s ease;
+}
+
+.auth-submit-btn:hover {
+  background-color: var(--color-primary-600);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-link {
+  @apply text-center;
+}
+
+.auth-link-text {
+  @apply text-sm;
+  color: var(--color-primary);
+}
+
+.form-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.form-field.md\\:col-span-2 {
+  @apply md:col-span-2;
+}
+
+.form-section {
+  @apply border-t pt-4 space-y-4;
+}
+
+.form-section-title {
+  @apply text-lg font-medium;
+}
+

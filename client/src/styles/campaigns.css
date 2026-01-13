@@ -1,0 +1,99 @@
+/* Campaign Styles */
+.campaigns-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+.campaign-card {
+  @apply bg-white rounded-lg shadow-lg overflow-hidden;
+}
+
+.campaign-image {
+  @apply w-full h-48 object-cover;
+}
+
+.campaign-content {
+  @apply p-6;
+}
+
+.campaign-title {
+  @apply text-xl font-semibold text-gray-900 mb-2;
+}
+
+.campaign-description {
+  @apply text-gray-600 text-sm mb-4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.campaign-ngo {
+  @apply text-sm text-gray-500 mb-4;
+}
+
+.campaign-ngo-name {
+  @apply font-medium;
+}
+
+.campaign-progress {
+  @apply mb-4;
+}
+
+.campaign-progress-header {
+  @apply flex justify-between text-sm mb-2;
+}
+
+.campaign-progress-label {
+  @apply text-gray-600;
+}
+
+.campaign-progress-amount {
+  @apply font-semibold;
+}
+
+.campaign-progress-bar-container {
+  @apply w-full bg-gray-200 rounded-full h-2;
+}
+
+.campaign-progress-bar {
+  @apply h-2 rounded-full;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 2px 8px rgba(17, 153, 142, 0.3);
+  transition: width 1s ease-out;
+}
+
+.campaign-meta {
+  @apply flex items-center justify-between text-sm text-gray-600 mb-4;
+}
+
+.campaign-meta-item {
+  @apply flex items-center;
+}
+
+.campaign-meta-icon {
+  @apply mr-1;
+}
+
+.campaign-action {
+  @apply w-full text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 6px rgba(102, 126, 234, 0.3);
+}
+
+.campaign-action:hover {
+  box-shadow: 0 10px 15px rgba(102, 126, 234, 0.4);
+  transform: translateY(-2px);
+}
+
+.campaign-action:active {
+  transform: translateY(0);
+}
+
+.campaign-empty {
+  @apply text-center py-12;
+}
+
+.campaign-empty-text {
+  @apply text-gray-500;
+}
+

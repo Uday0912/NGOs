@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* Donor-facing theme applied globally */
+  --color-primary: #0D9488;
+  --color-primary-600: #0b7f74;
+  --color-secondary: #38BDF8;
+  --color-accent: #FB923C;
+  --color-bg: #F3F4F6;
+  --color-surface: #ffffff;
+  --color-text: #1F2937;
+  --color-muted: #64748b;
+
+  --on-primary: #ffffff;
+  --on-secondary: #0f1724;
+  --focus-ring: rgba(13, 148, 136, 0.18);
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+

@@ -1,0 +1,91 @@
+/* Dashboard Styles - Donor Theme Applied */
+.dashboard-stats {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8;
+}
+
+.dashboard-content {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+}
+
+.dashboard-section {
+  @apply rounded-lg shadow;
+  background-color: var(--color-surface);
+  border: 1px solid rgba(13, 148, 136, 0.1);
+}
+
+.dashboard-section-header {
+  @apply px-6 py-4 flex justify-between items-center;
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.dashboard-section-title {
+  @apply text-xl font-semibold;
+  color: var(--color-primary);
+}
+
+.dashboard-section-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  @apply text-sm;
+  transition: opacity 0.2s ease;
+}
+
+.dashboard-section-link:hover {
+  opacity: 0.7;
+}
+
+.dashboard-section-content {
+  @apply p-6;
+}
+
+.dashboard-list {
+  @apply space-y-4;
+}
+
+.dashboard-list-item {
+  @apply flex justify-between items-center;
+}
+
+.dashboard-list-title {
+  @apply font-medium;
+  color: var(--color-text);
+}
+
+.dashboard-list-subtitle {
+  @apply text-sm;
+  color: var(--color-muted);
+}
+
+.dashboard-table {
+  @apply min-w-full divide-y;
+  border-color: rgba(31, 41, 55, 0.1);
+}
+
+.dashboard-table thead {
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.dashboard-table th {
+  @apply px-6 py-3 text-left text-xs font-medium uppercase;
+  color: var(--color-primary);
+  letter-spacing: 0.5px;
+}
+
+.dashboard-table tbody {
+  background-color: var(--color-surface);
+}
+
+.dashboard-table td {
+  @apply px-6 py-4 whitespace-nowrap text-sm;
+  color: var(--color-text);
+  border-bottom: 1px solid rgba(31, 41, 55, 0.08);
+}
+
+.dashboard-empty {
+  @apply text-center py-12;
+}
+
+.dashboard-empty-text {
+  color: var(--color-muted);
+}
+

@@ -1,0 +1,71 @@
+/* Navbar Styles - Donor Theme Applied */
+.navbar {
+  background-color: var(--color-surface);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-sm);
+  border-bottom: 1px solid rgba(13, 148, 136, 0.1);
+}
+
+.navbar-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.navbar-content {
+  @apply flex justify-between h-16;
+}
+
+.navbar-brand {
+  @apply flex items-center space-x-2;
+}
+
+.navbar-logo {
+  @apply h-8 w-8;
+  color: var(--color-primary);
+}
+
+.navbar-brand-text {
+  @apply text-xl font-bold;
+  color: var(--color-primary);
+}
+
+.navbar-menu {
+  @apply hidden md:ml-6 md:flex md:space-x-8;
+}
+
+.navbar-link {
+  @apply inline-flex items-center px-1 pt-1 text-sm font-medium;
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: var(--color-primary);
+}
+
+.navbar-link-gray {
+  @apply inline-flex items-center px-1 pt-1 text-sm font-medium;
+  color: var(--color-muted);
+  transition: color 0.2s ease;
+}
+
+.navbar-link-gray:hover {
+  color: var(--color-primary);
+}
+
+.navbar-user-info {
+  @apply flex items-center space-x-4;
+}
+
+.navbar-user-text {
+  @apply text-sm flex items-center;
+  color: var(--color-text);
+}
+
+.navbar-user-icon {
+  @apply mr-1;
+}
+
+.navbar-actions {
+  @apply flex items-center space-x-4;
+}
+
